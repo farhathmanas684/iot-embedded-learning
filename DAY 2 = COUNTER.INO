@@ -12,5 +12,5 @@ digitalWrite(13, LOW);
 delay(500);
 count = count + 1;
 Serial.print("Blink count: ");
-Serial.print(count);
+Serial.println(count);
 }
