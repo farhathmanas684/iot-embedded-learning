@@ -23,6 +23,7 @@ I am Furhath Manas. I am learning IOT and Embedded System step by step.
 - Day 18: Temperature Web Page
 - Day 19: Auto Refresh Web Page
 - Day 20: Smart Room Alert
+- ![Smart Room Project](smart-room-project.png)
 
 ## Tools
 
