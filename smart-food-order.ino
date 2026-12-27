@@ -6,7 +6,9 @@ int orderNumber = 0;
 
 void handleRoot() {
   String page = "<h1>Smart Food Order</h1>";
-  page = page + "<p><a href='/order'>Order Food</a></p>";
+  page = page + "<p><a href='/order'>1. Dosa - Rs 80</a></p>";
+  page = page + "<p><a href='/order'>2. Idli - Rs 40</a></p>";
+  page = page + "<p><a href='/order'>3. Biryani - Rs 180</a></p>";
   page = page + "<p>Orders: ";
   page = page + orderNumber;
   page = page + "</p>";
